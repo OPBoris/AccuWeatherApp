@@ -2,9 +2,9 @@
 Gruppenprojekt im Rahmen des Faches objektorientierte Dienstentwicklung am Technikum Wien.
 
 ## Team
-* Binder Moritz (ic24b002@technikum-wien.at)
-* Jan Kerschbaum (ic24b005@technikum-wien.at)
-* Opacic-Peric Boris (ic24b042@technikum-wien.at)
+* Moritz Binder
+* Jan Kerschbaum
+* Boris Opačić-Perić
 
 ## Meilensteine (Wöchentliches Update)
 - Projektdetails erstellt
